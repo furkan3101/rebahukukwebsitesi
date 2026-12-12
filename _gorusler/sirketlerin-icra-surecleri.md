@@ -6,7 +6,7 @@ description: "Ticari hayatta icra takibi, şirketlerin hem alacaklı hem borçlu
 
 Ticari hayatın doğal bir parçası olan alacak-borç ilişkileri, ödemeler aksadığında kısa sürede icra dosyalarına dönüşür. Bir şirket aynı dönemde bazı dosyalarda alacaklı, bazılarında borçlu, bazılarında ise üçüncü kişi sıfatıyla yer alabilir. Bu dosyaların her biri farklı süreler, farklı usuller ve farklı riskler içerir.
 
-Büromuz, şirketlere sürekli hukuki danışmanlık verdiği dönemlerde bu süreçlerin tamamında dosya takibi yürütmüş ve şirketlerin icra hukukundaki ihtiyaçlarını yakından tanıma imkânı bulmuştur.
+Büromuz, uzun süredir sürdürdüğü ve bugün de devam eden şirket danışmanlığı kapsamında, kurumsal müvekkillerinin alacaklı ya da borçlu olduğu icra dosyalarını takip etmektedir. Bu alandaki çalışmalarımız, şirket müvekkillerimizle birlikte her geçen yıl genişlemektedir.
 
 ## Şirket alacaklı olduğunda
 
