@@ -26,12 +26,23 @@
 - id: aile-hukuku
   ad: "Aile Hukuku"
   ikon: el
-  kisa: "Boşanma, velayet, nafaka, mal paylaşımı ve miras uyuşmazlıkları."
+  kisa: "Boşanma, velayet, nafaka ve mal rejiminin tasfiyesi davaları."
   maddeler:
     - "Anlaşmalı ve çekişmeli boşanma davaları"
     - "Velayet, kişisel ilişki ve nafaka davaları"
-    - "Mal rejiminin tasfiyesi"
-    - "Mirasçılık belgesi, tenkis ve miras paylaşımı davaları"
+    - "Mal rejiminin tasfiyesi ve katılma alacağı davaları"
+    - "Aile konutu şerhi ve koruma tedbirleri"
+
+- id: miras-hukuku
+  ad: "Miras Hukuku"
+  ikon: miras
+  kisa: "Mirasçılık belgesi, vasiyetname, miras paylaşımı, tenkis ve muris muvazaası davaları."
+  maddeler:
+    - "Mirasçılık belgesi (veraset ilamı) alınması ve iptali"
+    - "Vasiyetname düzenlenmesi, açılması ve iptali davaları"
+    - "Tenkis ve muris muvazaasına dayalı tapu iptali davaları"
+    - "Mirasın reddi ve terekenin tespiti"
+    - "Miras ortaklığının giderilmesi ve miras paylaşımı"
 
 - id: gayrimenkul-hukuku
   ad: "Gayrimenkul Hukuku"
@@ -63,3 +74,15 @@
     - "İtirazın iptali ve menfi tespit davaları"
     - "Kambiyo senetlerine dayalı takipler"
     - "İflas ve konkordato süreçleri"
+
+- id: idare-ve-vergi-hukuku
+  ad: "İdare ve Vergi Hukuku"
+  ikon: idare
+  kisa: "İdari işlemlere karşı iptal ve tam yargı davaları; vergi tarhiyatı ve cezalarına karşı uzlaşma ve dava süreçleri."
+  maddeler:
+    - "İdari işlemlere karşı iptal davaları"
+    - "İdarenin eylem ve işlemlerinden doğan zararlar için tam yargı davaları"
+    - "Kamu görevlilerine ilişkin atama ve disiplin uyuşmazlıkları"
+    - "İmar ve ruhsat işlemlerine ilişkin uyuşmazlıklar"
+    - "Vergi tarhiyatı ve vergi/ceza ihbarnamelerine karşı davalar"
+    - "Tarhiyat öncesi ve sonrası uzlaşma süreçleri"

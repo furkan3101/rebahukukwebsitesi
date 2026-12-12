@@ -1,6 +1,6 @@
 ---
 layout: default
-description: "REBA Avukatlık ve Hukuki Danışmanlık Bürosu — Sakarya Serdivan'da ceza, iş, aile, gayrimenkul, ticaret ile icra ve iflas hukuku alanlarında avukatlık ve hukuki danışmanlık."
+description: "REBA Avukatlık ve Hukuki Danışmanlık Bürosu — Sakarya Serdivan'da ceza, iş, aile, miras, gayrimenkul, ticaret, icra ve iflas ile idare ve vergi hukuku alanlarında avukatlık ve hukuki danışmanlık."
 ---
 {%- assign yayinlar = site.gorusler | concat: site.bulten | sort: "date" | reverse -%}
 
@@ -66,7 +66,7 @@ description: "REBA Avukatlık ve Hukuki Danışmanlık Bürosu — Sakarya Serdi
       <h2>Hangi konularda yanınızdayız?</h2>
       <p>Ceza yargılamasından ticari uyuşmazlıklara kadar farklı alanlarda dava takibi ve danışmanlık hizmeti veriyoruz.</p>
     </div>
-    <div class="izgara izgara-3">
+    <div class="izgara izgara-4">
       {%- for a in site.data.alanlar %}
       <a class="hizmet" href="{{ '/calisma-alanlari/' | relative_url }}#{{ a.id }}">
         <span class="hizmet-ikon">{% include ikon.html ad=a.ikon %}</span>
