@@ -25,6 +25,20 @@ Büromuz, uzun süredir sürdürdüğü ve bugün de devam eden şirket danışm
 - **Haczedilmezlik ve haciz sınırları:** Şirketin faaliyetini sürdürebilmesi için hacizlerin kanuni sınırlar içinde kalmasının sağlanması.
 - **Yapılandırma ve uzlaşma:** Dosyanın durumuna göre alacaklı ile ödeme planı veya sulh görüşmelerinin yürütülmesi.
 
+## Haciz anında tutanağın önemi
+
+Haciz, çoğu zaman şirketin iş yerinde, mesai saatleri içinde ve kısa bir süre içinde gerçekleşir. Bu kısa süre içinde yapılan beyanlar ve haciz tutanağına geçirilen bilgiler, sonraki tüm süreçlerin temelini oluşturur. Tutanağa yazdırılmayan bir beyan, ileride hakkın kullanılmasını güçleştirebilir, hatta tamamen engelleyebilir.
+
+Haciz sırasında özellikle şu hususların tutanağa açıkça geçirilmesi önem taşır:
+
+- **Malın kime ait olduğu:** Haczedilen malın borçluya değil başka bir şirkete, kiralayana veya üçüncü bir kişiye ait olduğu iddiası (istihkak iddiası). Borçlunun elinde bulunan malın ona ait olduğu kanunen karine kabul edildiğinden, bu iddianın haciz anında ileri sürülmesi ve dayanağının belirtilmesi büyük önem taşır.
+- **Haczedilemeyecek mallar:** Şirketin faaliyetini sürdürmesi için zorunlu olan veya kanunen haczi mümkün olmayan mal ve haklara ilişkin itirazlar.
+- **Malların durumu ve değeri:** Haczedilen malların niteliği, kullanım durumu ve değerine ilişkin gözlemler; düşük değer takdirine karşı itirazlar.
+- **Yediemin tercihi:** Malların nerede ve kim tarafından muhafaza edileceğine ilişkin talepler.
+- **Usule aykırılıklar:** Haciz sırasında karşılaşılan usulsüzlüklerin, şikâyet yoluna başvurulabilmesi için kayıt altına alınması.
+
+Haciz anında soğukkanlı kalmak, haklarını bilmek ve beyanların eksiksiz biçimde tutanağa geçirilmesini sağlamak, sonraki aşamada açılacak istihkak davası, şikâyet veya itirazların sonucunu doğrudan etkiler.
+
 ## Süreler her şeydir
 
 İcra hukukunda öngörülen süreler genellikle çok kısadır ve çoğu hak düşürücü niteliktedir. Bir tebligatın geç fark edilmesi ya da itirazın eksik gerekçeyle yapılması, sonradan telafisi güç sonuçlar doğurabilir. Bu nedenle şirketlerin kendilerine gelen tebligatları ve icra dosyalarını düzenli olarak takip eden bir hukuki destek sistemine sahip olması önemlidir.
