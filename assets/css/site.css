@@ -207,7 +207,7 @@ p { margin: 0 0 1em; }
 /* Çalışma alanları kartları */
 .izgara { display: grid; gap: 22px; }
 .izgara-3 { grid-template-columns: repeat(3, 1fr); }
-.izgara-yayin { grid-template-columns: repeat(auto-fit, minmax(290px, 370px)); justify-content: center; }
+.izgara-yayin { grid-template-columns: repeat(auto-fit, minmax(290px, 360px)); justify-content: center; }
 @media (max-width: 660px) { .izgara-yayin { grid-template-columns: 1fr; } }
 @media (max-width: 960px) { .izgara-3 { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 620px) { .izgara-3 { grid-template-columns: 1fr; } }
@@ -438,3 +438,5 @@ p { margin: 0 0 1em; }
   .alan-kart { padding: 24px 20px 10px; }
 }
 @media (max-width: 380px) { .logo-alt { display: none; } }
+.alt-logo { flex-direction: column; align-items: flex-start; gap: 10px; }
+.alt-logo .logo-alt { border-left: 0; padding-left: 0; }

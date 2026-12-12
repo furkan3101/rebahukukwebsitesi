@@ -13,7 +13,7 @@ Bu internet sitesi, 1136 sayılı Avukatlık Kanunu, Türkiye Barolar Birliği M
 
 ## Hukuki danışmanlık niteliği taşımaz
 
-Sitede yer alan makale, görüş, bülten ve diğer içerikler genel bilgilendirme niteliğindedir; hukuki görüş, mütalaa veya danışmanlık hizmeti yerine geçmez. Her somut olayın kendine özgü koşulları bulunduğundan, bu içeriklere dayanarak herhangi bir işlem yapmadan önce bir avukattan hukuki destek almanızı öneririz.
+Sitede yer alan blog yazıları, bülten haberleri ve diğer içerikler genel bilgilendirme niteliğindedir; blog yazıları yazarlarının kişisel değerlendirmelerini yansıtır ve hukuki görüş, mütalaa veya danışmanlık hizmeti yerine geçmez. Her somut olayın kendine özgü koşulları bulunduğundan, bu içeriklere dayanarak herhangi bir işlem yapmadan önce bir avukattan hukuki destek almanızı öneririz.
 
 İçerikler yayımlandıkları tarihteki mevzuat ve uygulama esas alınarak hazırlanmıştır. Sonradan meydana gelen mevzuat değişiklikleri veya yargı kararları nedeniyle güncelliğini yitirmiş olabilirler.
 

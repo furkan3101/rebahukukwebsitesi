@@ -1,0 +1,21 @@
+---
+title: "Hukuk Blog"
+permalink: /hukuk-blog/
+description: "REBA Hukuk avukatlarının hukuk ve hayatın farklı alanlarına dair blog yazıları."
+---
+{%- assign yazilar = site.gorusler | sort: "date" | reverse -%}
+{% include sayfa-basligi.html baslik="Hukuk Blog" ust_baslik="Yayınlarımız" aciklama="Hukuk ve hayatın farklı alanlarına dair kişisel düşüncelerimiz." %}
+
+<section class="bolum bolum-krem">
+  <div class="kap">
+    {%- if yazilar.size > 0 %}
+    <div class="izgara izgara-yayin">
+      {%- for y in yazilar %}
+      {% include yazi-karti.html yazi=y %}
+      {%- endfor %}
+    </div>
+    {%- else %}
+    <div class="bos-durum">{% include ikon.html ad="belge" %}<h3>İlk blog yazımız çok yakında</h3><p>Bu arada <a href="{{ '/hukuk-bulteni/' | relative_url }}">Hukuk Bülteni</a>'ne göz atabilirsiniz.</p></div>
+    {%- endif %}
+  </div>
+</section>

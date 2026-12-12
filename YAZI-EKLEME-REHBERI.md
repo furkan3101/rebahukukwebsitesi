@@ -6,13 +6,13 @@ Site artık **Jekyll** ile çalışıyor. GitHub Pages bunu kendiliğinden derle
 
 ---
 
-## 1. Yeni hukuki görüş yazısı eklemek
+## 1. Yeni blog yazısı eklemek
 
-1. `_sablon/hukuki-gorus-sablonu.md` dosyasını kopyalayın.
-2. Kopyayı `_gorusler` klasörüne yapıştırın.
+1. `_sablon/blog-yazisi-sablonu.md` dosyasını kopyalayın.
+2. Kopyayı `_gorusler` klasörüne yapıştırın (blog yazıları bu klasörde durur).
 3. Dosya adını yazının konusuna göre değiştirin. **Türkçe karakter ve boşluk kullanmayın**, kelimeleri tire ile ayırın:
    `_gorusler/kira-artis-orani-degerlendirme.md`
-   Bu ad yazının adresi olur: `rebahukuk.com.tr/hukuki-gorusler/kira-artis-orani-degerlendirme/`
+   Bu ad yazının adresi olur: `rebahukuk.com.tr/hukuk-blog/kira-artis-orani-degerlendirme/`
 4. Üstteki iki `---` çizgisi arasındaki bilgileri doldurun:
 
 ```
@@ -26,7 +26,7 @@ yazar: "Av. Ad SOYAD"
 
 5. Alt kısma yazının metnini yazın, kaydedin, GitHub'a gönderin.
 
-Yazı otomatik olarak **Hukuki Görüşler** sayfasına, ana sayfadaki **Yayınlarımız** bölümüne ve site haritasına eklenir.
+Yazı otomatik olarak **Hukuk Blog** sayfasına, ana sayfadaki **Yayınlarımız** bölümüne ve site haritasına eklenir.
 
 ## 2. Hukuk bülteni haberi eklemek
 

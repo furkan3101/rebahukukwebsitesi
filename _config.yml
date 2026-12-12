@@ -39,10 +39,11 @@ sosyal:
   x: "https://x.com/avukatoter"
 
 # Yazı koleksiyonları
+# gorusler = Hukuk Blog (_gorusler klasörü), bulten = Hukuk Bülteni (_bulten klasörü)
 collections:
   gorusler:
     output: true
-    permalink: /hukuki-gorusler/:name/
+    permalink: /hukuk-blog/:name/
   bulten:
     output: true
     permalink: /hukuk-bulteni/:name/
@@ -58,9 +59,9 @@ defaults:
       type: gorusler
     values:
       layout: yazi
-      tur: "Hukuki Görüş"
-      liste_url: /hukuki-gorusler/
-      liste_ad: "Hukuki Görüşler"
+      tur: "Hukuk Blog"
+      liste_url: /hukuk-blog/
+      liste_ad: "Hukuk Blog"
   - scope:
       path: ""
       type: bulten

@@ -16,7 +16,7 @@ layout: default
       {%- if page.kaynak %}
       <p class="kaynak"><strong>Kaynak:</strong> <a href="{{ page.kaynak }}" target="_blank" rel="noopener">{{ page.kaynak_ad | default: page.kaynak }}</a></p>
       {%- endif %}
-      <div class="uyari-kutu">{% include ikon.html ad="belge" %}<span>Bu yazı genel bilgilendirme amacıyla hazırlanmıştır; hukuki görüş veya danışmanlık niteliği taşımaz. Somut durumunuz için bir avukata danışmanızı öneririz.</span></div>
+      <div class="uyari-kutu">{% include ikon.html ad="belge" %}<span>{% if page.collection == "gorusler" %}Bu yazı, yazarının kişisel değerlendirmelerini yansıtır; hukuki görüş veya danışmanlık niteliği taşımaz.{% else %}Bu yazı genel bilgilendirme amacıyla hazırlanmıştır; hukuki görüş veya danışmanlık niteliği taşımaz. Somut durumunuz için bir avukata danışmanızı öneririz.{% endif %}</span></div>
       <div class="paylas">
         <span>Paylaşın:</span>
         <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url | uri_escape }}" target="_blank" rel="noopener" aria-label="LinkedIn'de paylaş">{% include ikon.html ad="linkedin" %}</a>
@@ -24,7 +24,7 @@ layout: default
         <a href="https://www.facebook.com/sharer/sharer.php?u={{ page.url | absolute_url | uri_escape }}" target="_blank" rel="noopener" aria-label="Facebook'ta paylaş">{% include ikon.html ad="facebook" %}</a>
         <a href="mailto:?subject={{ page.title | uri_escape }}&amp;body={{ page.url | absolute_url | uri_escape }}" aria-label="E-posta ile gönder">{% include ikon.html ad="posta" %}</a>
       </div>
-      <p><a class="metin-link" href="{{ page.liste_url | relative_url }}">{% include ikon.html ad="geri" %} Tüm {{ page.liste_ad }}</a></p>
+      <p><a class="metin-link" href="{{ page.liste_url | relative_url }}">{% include ikon.html ad="geri" %} {{ page.liste_ad }} sayfasına dön</a></p>
     </article>
     <aside class="yan">
       {%- assign digerleri = koleksiyon | where_exp: "y", "y.url != page.url" -%}

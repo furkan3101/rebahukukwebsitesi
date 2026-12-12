@@ -103,8 +103,8 @@ description: "REBA Avukatlık ve Hukuki Danışmanlık Bürosu — Sakarya Serdi
   <div class="kap">
     <div class="bolum-bas orta">
       <p class="ust-baslik">Yayınlarımız</p>
-      <h2>Hukuki görüşler ve güncel gelişmeler</h2>
-      <p>Kendi değerlendirmelerimizi ve dikkat çeken hukuki gelişmeleri düzenli olarak paylaşıyoruz.</p>
+      <h2>Hukuk blog ve hukuk bülteni</h2>
+      <p>Hukuka ve hayata dair düşüncelerimizi ve dikkat çeken hukuki gelişmeleri düzenli olarak paylaşıyoruz.</p>
     </div>
     {%- if yayinlar.size > 0 %}
     <div class="izgara izgara-yayin">
@@ -113,10 +113,10 @@ description: "REBA Avukatlık ve Hukuki Danışmanlık Bürosu — Sakarya Serdi
       {%- endfor %}
     </div>
     {%- else %}
-    <div class="bos-durum">{% include ikon.html ad="belge" %}<h3>Yazılarımız çok yakında burada</h3><p>Hukuki görüş yazılarımızı ve bülten haberlerimizi bu bölümde paylaşacağız.</p></div>
+    <div class="bos-durum">{% include ikon.html ad="belge" %}<h3>Yazılarımız çok yakında burada</h3><p>Blog yazılarımızı ve bülten haberlerimizi bu bölümde paylaşacağız.</p></div>
     {%- endif %}
     <div class="bolum-alt orta">
-      <a class="dugme dugme-cizgi" href="{{ '/hukuki-gorusler/' | relative_url }}">{% include ikon.html ad="belge" %} Hukuki Görüşler</a>
+      <a class="dugme dugme-cizgi" href="{{ '/hukuk-blog/' | relative_url }}">{% include ikon.html ad="belge" %} Hukuk Blog</a>
       <a class="dugme dugme-cizgi" href="{{ '/hukuk-bulteni/' | relative_url }}">{% include ikon.html ad="gazete" %} Hukuk Bülteni</a>
     </div>
   </div>
