@@ -1,0 +1,65 @@
+# Çalışma alanları — ana sayfa, Çalışma Alanları sayfası ve iletişim formu buradan beslenir.
+# ikon: _data/ikonlar.yml içindeki adlardan biri
+
+- id: ceza-hukuku
+  ad: "Ceza Hukuku"
+  ikon: terazi
+  kisa: "Soruşturma ve kovuşturma aşamalarında müdafilik; mağdur, müşteki ve katılan vekilliği."
+  maddeler:
+    - "Soruşturma aşamasında ifade ve sorgu süreçlerinde müdafilik"
+    - "Gözaltı, tutuklama ve adli kontrol kararlarına itiraz"
+    - "Kovuşturma aşamasında sanık müdafiliği"
+    - "Mağdur, müşteki ve katılan vekilliği"
+    - "İstinaf ve temyiz kanun yolu başvuruları"
+
+- id: is-hukuku
+  ad: "İş Hukuku"
+  ikon: canta
+  kisa: "İşçi–işveren uyuşmazlıkları, iş sözleşmeleri, kıdem ve ihbar tazminatı davaları."
+  maddeler:
+    - "Kıdem, ihbar ve diğer işçilik alacağı davaları"
+    - "İşe iade davaları"
+    - "İş sözleşmelerinin hazırlanması ve incelenmesi"
+    - "Zorunlu arabuluculuk süreçlerinde temsil"
+    - "İşverenlere iş hukuku danışmanlığı"
+
+- id: aile-hukuku
+  ad: "Aile Hukuku"
+  ikon: el
+  kisa: "Boşanma, velayet, nafaka, mal paylaşımı ve miras uyuşmazlıkları."
+  maddeler:
+    - "Anlaşmalı ve çekişmeli boşanma davaları"
+    - "Velayet, kişisel ilişki ve nafaka davaları"
+    - "Mal rejiminin tasfiyesi"
+    - "Mirasçılık belgesi, tenkis ve miras paylaşımı davaları"
+
+- id: gayrimenkul-hukuku
+  ad: "Gayrimenkul Hukuku"
+  ikon: bina
+  kisa: "Tapu işlemleri, kira uyuşmazlıkları, kat mülkiyeti ve imar hukuku."
+  maddeler:
+    - "Tapu iptali ve tescil davaları"
+    - "Kira tespit ve tahliye davaları"
+    - "Kat mülkiyeti ve ortak alan uyuşmazlıkları"
+    - "Ortaklığın giderilmesi (izale-i şuyu) davaları"
+    - "İmar mevzuatına ilişkin danışmanlık"
+
+- id: ticaret-hukuku
+  ad: "Ticaret Hukuku"
+  ikon: kalkan
+  kisa: "Şirket kuruluşları, birleşme ve devralmalar, ticari sözleşmeler ve uyuşmazlık çözümü."
+  maddeler:
+    - "Şirket kuruluşu ve esas sözleşme işlemleri"
+    - "Birleşme, bölünme ve devralma süreçleri"
+    - "Ticari sözleşmelerin hazırlanması ve müzakeresi"
+    - "Ticari uyuşmazlıklarda dava ve arabuluculuk"
+
+- id: icra-iflas-hukuku
+  ad: "İcra ve İflas Hukuku"
+  ikon: tokmak
+  kisa: "Alacak takibi, icra takipleri, iflas ve konkordato işlemleri."
+  maddeler:
+    - "İlamlı ve ilamsız icra takipleri"
+    - "İtirazın iptali ve menfi tespit davaları"
+    - "Kambiyo senetlerine dayalı takipler"
+    - "İflas ve konkordato süreçleri"

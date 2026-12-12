@@ -1,0 +1,9 @@
+{%- assign y = include.yazi -%}
+<article class="yazi-kart{% if y.collection == 'bulten' %} bulten{% endif %}">
+  <div class="yazi-kart-ic">
+    <div class="yazi-meta"><span class="etiket">{{ y.tur }}</span>{% include tarih.html tarih=y.date %}</div>
+    <h3><a href="{{ y.url | relative_url }}">{{ y.title }}</a></h3>
+    <p>{{ y.description | default: y.content | strip_html | truncatewords: 40 }}</p>
+    <span class="metin-link">Devamını okuyun {% include ikon.html ad="ok" %}</span>
+  </div>
+</article>

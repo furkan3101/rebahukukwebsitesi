@@ -1,0 +1,21 @@
+---
+title: "Hukuk Bülteni"
+permalink: /hukuk-bulteni/
+description: "Mevzuat değişiklikleri, yargı kararları ve dikkat çeken hukuki gelişmeler hakkında kısa bilgilendirmeler."
+---
+{%- assign yazilar = site.bulten | sort: "date" | reverse -%}
+{% include sayfa-basligi.html baslik="Hukuk Bülteni" ust_baslik="Yayınlarımız" aciklama="Mevzuat değişiklikleri, yargı kararları ve dikkat çeken hukuki gelişmeler." %}
+
+<section class="bolum bolum-krem">
+  <div class="kap">
+    {%- if yazilar.size > 0 %}
+    <div class="izgara izgara-yayin">
+      {%- for y in yazilar %}
+      {% include yazi-karti.html yazi=y %}
+      {%- endfor %}
+    </div>
+    {%- else %}
+    <div class="bos-durum">{% include ikon.html ad="gazete" %}<h3>Bülten haberlerimiz çok yakında</h3><p>Bu arada <a href="{{ '/hukuki-gorusler/' | relative_url }}">Hukuki Görüşler</a>'e göz atabilirsiniz.</p></div>
+    {%- endif %}
+  </div>
+</section>

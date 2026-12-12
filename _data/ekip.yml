@@ -1,0 +1,28 @@
+# Ekip — sıralama burada belirlenir.
+# foto: assets/img/ekip/ klasöründeki dosya adı
+# ozgecmis: isteğe bağlı kısa özgeçmiş; doldurursanız Ekibimiz sayfasında görünür.
+
+- ad: "Av. Muhammed Furkan ÖTER"
+  unvan: "Avukat"
+  foto: muhammed-furkan-oter.webp
+  ozgecmis: ""
+
+- ad: "Av. Rümeysa SARKIN ÖTER"
+  unvan: "Avukat"
+  foto: rumeysa-sarkin-oter.webp
+  ozgecmis: ""
+
+- ad: "Av. Berkay KAFALI"
+  unvan: "Avukat"
+  foto: berkay-kafali.webp
+  ozgecmis: ""
+
+- ad: "Av. Neslişah AYDIN KAFALI"
+  unvan: "Avukat"
+  foto: neslisah-aydin-kafali.webp
+  ozgecmis: ""
+
+- ad: "Av. Elif Sena KOÇ"
+  unvan: "Avukat"
+  foto: elif-sena-koc.webp
+  ozgecmis: ""

@@ -1,0 +1,17 @@
+<ul class="iletisim-liste">
+  <li><span class="ikon-kutu">{% include ikon.html ad="konum" %}</span><div><strong>Adres</strong><span>{{ site.buro.adres }}</span></div></li>
+  <li><span class="ikon-kutu">{% include ikon.html ad="telefon" %}</span><div><strong>Telefon</strong><a href="tel:{{ site.buro.telefon_link }}">{{ site.buro.telefon }}</a></div></li>
+  <li><span class="ikon-kutu">{% include ikon.html ad="posta" %}</span><div><strong>E-posta</strong><a href="mailto:{{ site.buro.eposta }}">{{ site.buro.eposta }}</a></div></li>
+  <li><span class="ikon-kutu">{% include ikon.html ad="saat" %}</span><div><strong>Çalışma Saatleri</strong><span>{{ site.buro.saatler }} · {{ site.buro.saatler_ek }}</span></div></li>
+</ul>
+<div class="harita" data-harita="{{ site.buro.harita }}">
+  <div class="harita-yer">
+    {% include ikon.html ad="konum" %}
+    <button class="dugme dugme-bordo dugme-kucuk" type="button">Haritayı göster</button>
+    <p>Harita Google Haritalar üzerinden yüklenir; yüklendiğinde Google çerez kullanabilir. Ayrıntılar için <a href="{{ '/cerez-politikasi/' | relative_url }}">Çerez Politikası</a>.</p>
+  </div>
+</div>
+<div class="harita-linkler">
+  <a class="metin-link" href="https://www.google.com/maps/dir/?api=1&amp;destination={{ site.buro.enlem }},{{ site.buro.boylam }}" target="_blank" rel="noopener">{% include ikon.html ad="yol" %} Yol tarifi alın</a>
+  <a class="metin-link" href="https://www.google.com/maps/search/?api=1&amp;query={{ site.buro.enlem }},{{ site.buro.boylam }}" target="_blank" rel="noopener">{% include ikon.html ad="dis" %} Google Haritalar'da açın</a>
+</div>

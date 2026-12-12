@@ -1,0 +1,102 @@
+# ------------------------------------------------------------
+#  REBA Avukatlık ve Hukuki Danışmanlık Bürosu — site ayarları
+#  Bu dosyayı değiştirdikten sonra GitHub'a göndermeniz yeterli.
+# ------------------------------------------------------------
+
+title: "REBA Avukatlık ve Hukuki Danışmanlık Bürosu"
+tagline: "Sakarya Avukatlık ve Hukuki Danışmanlık"
+description: "Sakarya Serdivan'da ceza, iş, aile, gayrimenkul, ticaret ile icra ve iflas hukuku alanlarında avukatlık ve hukuki danışmanlık hizmeti."
+url: "https://rebahukuk.com.tr"
+baseurl: ""
+lang: tr_TR
+timezone: Europe/Istanbul
+logo: /assets/img/icon-512.png
+
+# Büro bilgileri (sayfaların her yerinde buradan okunur)
+buro:
+  kisa_ad: "REBA Hukuk"
+  adres: "İstiklal Mah. Kader Sok. No:4 D:3 Yakut İş Merkezi Serdivan/SAKARYA"
+  sokak: "İstiklal Mah. Kader Sok. No:4 D:3 Yakut İş Merkezi"
+  ilce: "Serdivan"
+  il: "Sakarya"
+  telefon: "+90 (264) 503 14 56"
+  telefon_link: "+902645031456"
+  whatsapp: "902645031456"
+  eposta: "info@rebahukuk.com.tr"
+  saatler: "Pazartesi – Cuma: 09:00 – 18:00"
+  saatler_ek: "Cumartesi: randevu ile"
+  enlem: 40.772454
+  boylam: 30.3745164
+  formspree: "https://formspree.io/f/meajagja"
+  harita: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.525769738812!2d30.374516399999997!3d40.772453999999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14ccb3dfde85bf55%3A0x1fcce7477c800d81!2zUkVCQSBBdnVrYXRsxLFrIHZlIEh1a3VraSBEYW7EscWfbWFubMSxayBCw7xyb3N1!5e0!3m2!1str!2str!4v1786267385547!5m2!1str!2str"
+  # KVKK metninde "veri sorumlusu" olarak görünen ad — lütfen kontrol edin
+  veri_sorumlusu: "Av. Muhammed Furkan ÖTER (REBA Avukatlık ve Hukuki Danışmanlık Bürosu)"
+
+sosyal:
+  instagram: "https://instagram.com/rebahukuk"
+  facebook: "https://www.facebook.com/profile.php?id=61588743072947"
+  linkedin: "https://www.linkedin.com/in/mfurkanoter/"
+  x: "https://x.com/avukatoter"
+
+# Yazı koleksiyonları
+collections:
+  gorusler:
+    output: true
+    permalink: /hukuki-gorusler/:name/
+  bulten:
+    output: true
+    permalink: /hukuk-bulteni/:name/
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+      image: /assets/img/og-image.jpg
+  - scope:
+      path: ""
+      type: gorusler
+    values:
+      layout: yazi
+      tur: "Hukuki Görüş"
+      liste_url: /hukuki-gorusler/
+      liste_ad: "Hukuki Görüşler"
+  - scope:
+      path: ""
+      type: bulten
+    values:
+      layout: yazi
+      tur: "Hukuk Bülteni"
+      liste_url: /hukuk-bulteni/
+      liste_ad: "Hukuk Bülteni"
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+
+feed:
+  collections:
+    - gorusler
+    - bulten
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+
+# Yayınlanmayacak dosyalar
+exclude:
+  - README.md
+  - "Claude outputs"
+  - YAZI-EKLEME-REHBERI.md
+  - _sablon
+  - "berkay foto.jpg"
+  - "berkay foto-FURKAN.jpg"
+  - "elifsena foto.jpg"
+  - "furkan foto.jpg"
+  - "Furkan foto-FURKAN.jpg"
+  - "neslisah foto.jpg"
+  - "rumeysa foto.jpg"
+  - "Rümeysa foto-FURKAN.jpg"
+  - "reba logo.jpg"

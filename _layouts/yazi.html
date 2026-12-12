@@ -1,0 +1,48 @@
+---
+layout: default
+---
+{%- assign koleksiyon = site[page.collection] | sort: "date" | reverse -%}
+<section class="sayfa-bas">
+  <div class="kap">
+    <nav class="yol-izi" aria-label="Sayfa konumu"><a href="{{ '/' | relative_url }}">Ana Sayfa</a><span>/</span><a href="{{ page.liste_url | relative_url }}">{{ page.liste_ad }}</a></nav>
+    <h1>{{ page.title }}</h1>
+    <div class="yazi-meta"><span class="etiket">{{ page.tur }}</span>{% include tarih.html tarih=page.date %}{% if page.yazar %}<span>· {{ page.yazar }}</span>{% endif %}</div>
+  </div>
+</section>
+<section class="metin-govde">
+  <div class="kap metin-izgara">
+    <article class="prose">
+      {{ content }}
+      {%- if page.kaynak %}
+      <p class="kaynak"><strong>Kaynak:</strong> <a href="{{ page.kaynak }}" target="_blank" rel="noopener">{{ page.kaynak_ad | default: page.kaynak }}</a></p>
+      {%- endif %}
+      <div class="uyari-kutu">{% include ikon.html ad="belge" %}<span>Bu yazı genel bilgilendirme amacıyla hazırlanmıştır; hukuki görüş veya danışmanlık niteliği taşımaz. Somut durumunuz için bir avukata danışmanızı öneririz.</span></div>
+      <div class="paylas">
+        <span>Paylaşın:</span>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url | uri_escape }}" target="_blank" rel="noopener" aria-label="LinkedIn'de paylaş">{% include ikon.html ad="linkedin" %}</a>
+        <a href="https://x.com/intent/post?url={{ page.url | absolute_url | uri_escape }}&amp;text={{ page.title | uri_escape }}" target="_blank" rel="noopener" aria-label="X'te paylaş">{% include ikon.html ad="x" %}</a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u={{ page.url | absolute_url | uri_escape }}" target="_blank" rel="noopener" aria-label="Facebook'ta paylaş">{% include ikon.html ad="facebook" %}</a>
+        <a href="mailto:?subject={{ page.title | uri_escape }}&amp;body={{ page.url | absolute_url | uri_escape }}" aria-label="E-posta ile gönder">{% include ikon.html ad="posta" %}</a>
+      </div>
+      <p><a class="metin-link" href="{{ page.liste_url | relative_url }}">{% include ikon.html ad="geri" %} Tüm {{ page.liste_ad }}</a></p>
+    </article>
+    <aside class="yan">
+      {%- assign digerleri = koleksiyon | where_exp: "y", "y.url != page.url" -%}
+      {%- if digerleri.size > 0 %}
+      <div class="yan-kutu">
+        <h3>Diğer yazılar</h3>
+        <ul>
+          {%- for y in digerleri limit: 5 %}
+          <li><a href="{{ y.url | relative_url }}">{{ y.title }}<small>{% include tarih.html tarih=y.date %}</small></a></li>
+          {%- endfor %}
+        </ul>
+      </div>
+      {%- endif %}
+      <div class="yan-kutu">
+        <h3>Hukuki desteğe mi ihtiyacınız var?</h3>
+        <p>Konunuzla ilgili ön görüşme için bize ulaşın.</p>
+        <a class="dugme dugme-bordo dugme-kucuk" href="{{ '/iletisim/' | relative_url }}">İletişime geçin</a>
+      </div>
+    </aside>
+  </div>
+</section>

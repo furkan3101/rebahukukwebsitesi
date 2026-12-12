@@ -1,0 +1,21 @@
+---
+title: "Hukuki Görüşler"
+permalink: /hukuki-gorusler/
+description: "REBA Hukuk avukatlarının güncel hukuki meselelere ilişkin değerlendirme ve görüş yazıları."
+---
+{%- assign yazilar = site.gorusler | sort: "date" | reverse -%}
+{% include sayfa-basligi.html baslik="Hukuki Görüşler" ust_baslik="Yayınlarımız" aciklama="Güncel hukuki meselelere ilişkin kendi değerlendirmelerimiz." %}
+
+<section class="bolum bolum-krem">
+  <div class="kap">
+    {%- if yazilar.size > 0 %}
+    <div class="izgara izgara-yayin">
+      {%- for y in yazilar %}
+      {% include yazi-karti.html yazi=y %}
+      {%- endfor %}
+    </div>
+    {%- else %}
+    <div class="bos-durum">{% include ikon.html ad="belge" %}<h3>İlk görüş yazımız çok yakında</h3><p>Bu arada <a href="{{ '/hukuk-bulteni/' | relative_url }}">Hukuk Bülteni</a>'ne göz atabilirsiniz.</p></div>
+    {%- endif %}
+  </div>
+</section>

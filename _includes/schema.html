@@ -1,0 +1,31 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "@id": "{{ site.url }}/#buro",
+  "name": {{ site.title | jsonify }},
+  "url": "{{ site.url }}/",
+  "logo": "{{ site.url }}/assets/img/icon-512.png",
+  "image": "{{ site.url }}/assets/img/og-image.jpg",
+  "description": {{ site.description | jsonify }},
+  "telephone": "{{ site.buro.telefon_link }}",
+  "email": "{{ site.buro.eposta }}",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": {{ site.buro.sokak | jsonify }},
+    "addressLocality": {{ site.buro.ilce | jsonify }},
+    "addressRegion": {{ site.buro.il | jsonify }},
+    "addressCountry": "TR"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": {{ site.buro.enlem }}, "longitude": {{ site.buro.boylam }} },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "opens": "09:00",
+    "closes": "18:00"
+  }],
+  "areaServed": { "@type": "Country", "name": "Türkiye" },
+  "knowsAbout": [{% for a in site.data.alanlar %}{{ a.ad | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}],
+  "sameAs": [{{ site.sosyal.instagram | jsonify }}, {{ site.sosyal.facebook | jsonify }}, {{ site.sosyal.linkedin | jsonify }}, {{ site.sosyal.x | jsonify }}]
+}
+</script>

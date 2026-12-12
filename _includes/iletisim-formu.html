@@ -1,0 +1,41 @@
+<form class="form" action="{{ site.buro.formspree }}" method="POST" data-formspree>
+  <h3>Bize yazın</h3>
+  <p>Formu doldurun, size en kısa sürede dönüş yapalım. <span class="zorunlu">*</span> işaretli alanlar zorunludur.</p>
+  <input type="hidden" name="_subject" value="rebahukuk.com.tr — yeni iletişim formu mesajı">
+  <div class="bal" aria-hidden="true"><label>Bu alanı boş bırakın <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+  <div class="alan">
+    <label for="f-ad">Ad Soyad <span class="zorunlu">*</span></label>
+    <input id="f-ad" name="ad_soyad" type="text" autocomplete="name" required>
+  </div>
+  <div class="form-satir">
+    <div class="alan">
+      <label for="f-tel">Telefon</label>
+      <input id="f-tel" name="telefon" type="tel" autocomplete="tel">
+    </div>
+    <div class="alan">
+      <label for="f-eposta">E-posta <span class="zorunlu">*</span></label>
+      <input id="f-eposta" name="email" type="email" autocomplete="email" required>
+    </div>
+  </div>
+  <div class="alan">
+    <label for="f-alan">Konu</label>
+    <select id="f-alan" name="hukuki_alan">
+      <option value="">Seçiniz</option>
+      {%- for a in site.data.alanlar %}
+      <option value="{{ a.ad }}">{{ a.ad }}</option>
+      {%- endfor %}
+      <option value="Diğer">Diğer</option>
+    </select>
+  </div>
+  <div class="alan">
+    <label for="f-mesaj">Mesajınız <span class="zorunlu">*</span></label>
+    <textarea id="f-mesaj" name="mesaj" rows="5" required></textarea>
+  </div>
+  <label class="onay">
+    <input type="checkbox" name="kvkk_bilgilendirme" value="Aydınlatma metnini okudum" required>
+    <span>Kişisel verilerimin işlenmesine ilişkin <a href="{{ '/kvkk-aydinlatma-metni/' | relative_url }}" target="_blank" rel="noopener">KVKK Aydınlatma Metni</a>'ni okudum.</span>
+  </label>
+  <button class="dugme dugme-bordo" type="submit">Mesajı gönder</button>
+  <p class="form-durum" role="status" aria-live="polite"></p>
+  <p class="form-not">{% include ikon.html ad="kilit" %}<span>Dosyanıza ilişkin ayrıntıları ve sağlık, ceza mahkûmiyeti gibi özel nitelikli kişisel verilerinizi form yerine yüz yüze görüşmemizde paylaşmanızı rica ederiz.</span></p>
+</form>

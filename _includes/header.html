@@ -1,0 +1,19 @@
+<header class="ust">
+  <div class="kap ust-ic">
+    <a class="logo" href="{{ '/' | relative_url }}" aria-label="REBA Avukatlık ve Hukuki Danışmanlık Bürosu — Ana sayfa">
+      <img src="{{ '/assets/img/logo-yatay-koyu.webp' | relative_url }}" alt="REBA" width="400" height="78">
+      <span class="logo-alt">Avukatlık ve Hukuki<br>Danışmanlık Bürosu</span>
+    </a>
+    <button class="menu-dugme" type="button" aria-expanded="false" aria-controls="ana-menu">
+      <span class="gizli">Menü</span>
+      <span class="ac">{% include ikon.html ad="menu" %}</span>
+      <span class="kapat">{% include ikon.html ad="kapat" %}</span>
+    </button>
+    <nav class="menu" id="ana-menu" aria-label="Ana menü">
+      {%- for m in site.data.menu %}
+      <a href="{{ m.url | relative_url }}"{% if page.url contains m.url %} aria-current="page"{% endif %}>{{ m.ad }}</a>
+      {%- endfor %}
+      <a class="dugme dugme-bordo" href="{{ '/iletisim/' | relative_url }}"{% if page.url == "/iletisim/" %} aria-current="page"{% endif %}>İletişim</a>
+    </nav>
+  </div>
+</header>

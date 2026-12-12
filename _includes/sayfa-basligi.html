@@ -1,0 +1,10 @@
+<section class="sayfa-bas">
+  <div class="kap">
+    <nav class="yol-izi" aria-label="Sayfa konumu"><a href="{{ '/' | relative_url }}">Ana Sayfa</a>{% if include.ust_url %}<span>/</span><a href="{{ include.ust_url | relative_url }}">{{ include.ust_ad }}</a>{% endif %}<span>/</span>{{ include.kisa | default: include.baslik }}</nav>
+    {%- if include.ust_baslik %}<p class="ust-baslik">{{ include.ust_baslik }}</p>{% endif %}
+    <h1>{{ include.baslik }}</h1>
+    {%- if include.aciklama %}
+    <p>{{ include.aciklama }}</p>
+    {%- endif %}
+  </div>
+</section>

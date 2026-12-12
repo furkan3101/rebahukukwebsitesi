@@ -1,0 +1,25 @@
+---
+title: "Ekibimiz"
+permalink: /ekibimiz/
+description: "REBA Avukatlık ve Hukuki Danışmanlık Bürosu avukatları."
+---
+{% include sayfa-basligi.html baslik="Ekibimiz" ust_baslik="Avukatlarımız" aciklama="Dosyalarınızı birlikte takip eden avukat kadromuz." %}
+
+<section class="bolum bolum-beyaz">
+  <div class="kap">
+    <div class="ekip">
+      {%- for k in site.data.ekip %}
+      <div class="kisi">
+        <div class="kisi-foto"><img src="{{ '/assets/img/ekip/' | append: k.foto | relative_url }}" alt="{{ k.ad }}" width="480" height="600" loading="lazy"></div>
+        <h3>{{ k.ad }}</h3>
+        <p>{{ k.unvan }}</p>
+        {%- if k.ozgecmis != "" and k.ozgecmis %}
+        <p class="ozgecmis">{{ k.ozgecmis }}</p>
+        {%- endif %}
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{% include cagri.html %}

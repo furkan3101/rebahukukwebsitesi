@@ -1,0 +1,29 @@
+---
+layout: default
+---
+{% include sayfa-basligi.html baslik=page.title ust_baslik=page.ust_baslik aciklama=page.description %}
+<section class="metin-govde">
+  <div class="kap metin-izgara">
+    <article class="prose">
+      {%- if page.guncelleme %}
+      <p><em>Son güncelleme: {% include tarih.html tarih=page.guncelleme %}</em></p>
+      {%- endif %}
+      {{ content }}
+    </article>
+    <aside class="yan">
+      <div class="yan-kutu">
+        <h3>Yasal Metinler</h3>
+        <ul>
+          <li><a href="{{ '/kvkk-aydinlatma-metni/' | relative_url }}">KVKK Aydınlatma Metni</a></li>
+          <li><a href="{{ '/cerez-politikasi/' | relative_url }}">Çerez Politikası</a></li>
+          <li><a href="{{ '/yasal-uyari/' | relative_url }}">Yasal Uyarı</a></li>
+        </ul>
+      </div>
+      <div class="yan-kutu">
+        <h3>Sorunuz mu var?</h3>
+        <p>Kişisel verilerinize ilişkin başvurularınız için bize ulaşabilirsiniz.</p>
+        <a class="dugme dugme-bordo dugme-kucuk" href="mailto:{{ site.buro.eposta }}">{% include ikon.html ad="posta" %} {{ site.buro.eposta }}</a>
+      </div>
+    </aside>
+  </div>
+</section>
