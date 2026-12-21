@@ -2,7 +2,6 @@
 title: "Nafaka Alacağında Faiz Hangi Tarihten İşler?"
 date: 2026-12-21
 description: "Nafaka artırım ilamlarına dayalı takiplerde faiz başlangıcı tek bir tarihe bağlı değildir; alacak kalemine göre değişir, uygulanacak oran da dönemine göre farklılık arz eder."
-yazar: "Av. Muhammed Furkan ÖTER"
 ---
 
 ## GİRİŞ
