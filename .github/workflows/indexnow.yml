@@ -1,0 +1,29 @@
+# Her yayından sonra değişen sayfaları IndexNow ile Bing ve Yandex'e bildirir.
+# Elle tüm siteyi bildirmek için: GitHub > Actions > IndexNow > Run workflow.
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  bildir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Değişen dosyaları bul
+        run: |
+          BEFORE="${{ github.event.before }}"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
+            echo "__TUMU__" > degisenler.txt
+          else
+            git diff --name-only "$BEFORE" "${{ github.sha }}" > degisenler.txt
+          fi
+          cat degisenler.txt
+
+      - name: Sayfa yayına girene kadar bekle ve bildir
+        run: python3 .github/scripts/indexnow.py degisenler.txt
